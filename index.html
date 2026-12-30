@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Nguyễn Thế Viên, Quản lý dự án SQC</title>
+<meta name="claude:search" content="Trang giới thiệu cá nhân, portfolio và hồ sơ năng lực của Nguyễn Thế Viên, Quản lý dự án tại SQC. Người xem đọc bốn dự án nhà máy, nhà kho có sơ đồ cách xử lý tại công trường, xem quá trình làm việc, chứng chỉ và liên hệ qua Zalo hoặc email. Giao diện nền trắng, xanh navy và xanh cyan, mở đầu bằng ảnh công trường.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nguyễn Thế Viên, Quản lý dự án tại SQC. Tổng thầu thiết kế và thi công nhà máy, nhà kho: Mi-Jack, Farina, ACI Long Hậu, Thiên Long Long Thành.">
+<style>
+/* Màu và font theo bộ nhận diện SQC */
+:root{color-scheme:light;--cyan:#00AEEF;--than:#3B3B3B;--navy:#1C3F9B;--do:#8B1921;--nen:#F2F4F7;--vien:#D5DAE3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--than);font:17px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3,p,dl,dd,ol,ul,figure{margin:0}
+h1,h2,h3{color:var(--navy);line-height:1.22;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.15}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:clamp(22px,2.3vw,28px)}
+p{max-width:66ch}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:4px;background:var(--cyan);color:#10192E;font-weight:700;text-decoration:none}
+.btn:hover{background:#4CC6F4}
+.btn.phu{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn.phu:hover{background:#fff;color:var(--navy)}
+
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--vien)}
+header .w{display:flex;align-items:center;gap:8px 28px;min-height:72px}
+header img{width:140px;flex:none}
+nav{margin-left:auto;display:flex;gap:4px 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--than);text-decoration:none;font-size:16px}
+nav a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:6px}
+
+.mo{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);background:var(--navy);color:#fff;min-height:min(680px,calc(100vh - 73px))}
+.mo>div{align-self:center;padding:clamp(40px,5vw,72px) clamp(24px,4vw,64px) clamp(40px,5vw,72px) max(5vw,18px,calc((100vw - 1240px)/2 + 5vw))}
+.mo h1{color:#fff}
+.mo .vai{font-size:clamp(19px,1.8vw,23px);line-height:1.4;margin-top:12px}
+.mo .loi{margin-top:24px;max-width:46ch}
+.nut{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.mo img{width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+
+.dau{display:grid;gap:14px;margin-bottom:clamp(32px,4vw,56px)}
+dl.so{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 28px}
+.chu dl.so{grid-template-columns:repeat(2,minmax(0,1fr))}
+dl.so div{border-top:2px solid var(--navy);padding-top:10px}
+dl.so dt{font-size:15px}
+dl.so dd{font-weight:700;color:var(--navy);font-size:20px;line-height:1.3}
+.da{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:start}
+.chu{display:grid;gap:16px}
+.chu ul{padding-left:20px;display:grid;gap:10px;max-width:64ch}
+.noi{font-size:16px}
+figcaption{font-size:15px;line-height:1.45;margin-top:10px}
+figure>img{width:100%}
+svg text{font-family:Arial,Helvetica,sans-serif}
+
+.lun{display:grid;gap:14px}
+.lun p{display:flex;justify-content:space-between;gap:12px;max-width:none;line-height:1.35}
+.lun b{color:var(--navy);white-space:nowrap;flex:none}
+.thanh{height:22px;background:#fff;margin-top:6px;display:flex}
+.thanh i{display:block;height:100%}
+.nhat{background:var(--nen)}
+.gcn{margin-top:clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:#fff}
+.gcn img{width:100%;height:100%;object-fit:cover}
+.gcn div{padding:clamp(24px,3.5vw,48px);align-self:center;display:grid;gap:12px}
+.khac{display:grid;gap:clamp(64px,8vw,112px)}
+
+.lam{background:var(--navy);color:#fff}
+.lam h2,.lam h3{color:#fff}
+.lam h3{font-size:21px}
+.bon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px)}
+.bon div{display:grid;gap:8px;align-content:start}
+
+.bang{border:1px solid var(--vien);overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4}
+caption{text-align:left;padding:12px 14px;background:var(--navy);color:#fff;font-weight:700}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--vien)}
+tbody tr:nth-child(even){background:var(--nen)}
+tr:last-child td{border-bottom:0}
+.che{display:block;height:14px;width:76px;background:var(--than)}
+
+.qt{list-style:none;padding:0;display:grid}
+.qt li{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--vien)}
+.qt b{color:var(--navy)}
+.qt li:last-child{font-weight:700}
+.toi{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.hs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:40px}
+.hs h3{font-size:19px;margin-bottom:8px}
+.hs p{font-size:16px}
+
+.lh{background:var(--than);color:#fff}
+.lh h2{color:#fff}
+.lh a:not(.btn){color:#fff}
+.lh .to{font-size:clamp(20px,2.4vw,28px);font-weight:700;overflow-wrap:anywhere}
+footer{font-size:15px;padding-block:24px;border-top:4px solid var(--cyan)}
+
+@media(max-width:820px){
+ .mo,.da,.gcn,.toi,.hs{grid-template-columns:minmax(0,1fr)}
+ .mo{min-height:0}
+ .mo>div{padding:36px max(5vw,18px) 40px}
+ .mo img{order:-1;height:auto;aspect-ratio:16/10}
+ .toi img{max-width:240px}
+ .khac .chu{order:-1}
+}
+@media(max-width:640px){
+ header .w{flex-wrap:wrap;padding-block:8px;gap:0 20px}
+ header{position:static}
+ nav{margin-left:0;width:100%;justify-content:space-between;gap:12px}
+ .bon{grid-template-columns:minmax(0,1fr)}
+ .qt li{grid-template-columns:104px 1fr;gap:12px}
+ th,td{padding:10px 8px;font-size:14px}
+ .che{width:44px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header><div class="w">
+ <img src="anh/logo-sqc.jpg" width="224" height="81" alt="SQC Construction">
+ <nav aria-label="Mục chính"><a href="#du-an">Dự án</a><a href="#cach-lam">Cách làm</a><a href="#ho-so">Hồ sơ</a><a href="#lien-he">Liên hệ</a></nav>
+</div></header>
+
+<main>
+<section class="mo">
+ <div>
+  <h1>Nguyễn Thế Viên</h1>
+  <p class="vai">Quản lý dự án tại SQC, tổng thầu thiết kế và thi công nhà máy, nhà kho</p>
+  <p class="loi">Tôi vào nghề năm 2014 ở vị trí kỹ thuật hiện trường và gắn bó với SQC đến nay. Ba dự án đã hoàn thành dưới đây đều đúng tiến độ cam kết với chủ đầu tư, kể cả phần việc phát sinh.</p>
+  <div class="nut"><a class="btn" href="https://zalo.me/0911089990">Nhắn Zalo về dự án của bạn</a><a class="btn phu" href="#du-an">Xem dự án</a></div>
+ </div>
+ <img src="anh/mi-jack-cat-noc-2024-08-13.webp" alt="Đội dự án SQC nhìn lên mặt dựng nhà xưởng trong lễ cất nóc ngày 13/08/2024">
+</section>
+
+<section class="band nhat" id="du-an">
+ <div class="w">
+  <div class="dau">
+   <h2>Mi-Jack Việt Nam: xử lý nền cát mới san lấp</h2>
+   <p>Nhà máy công nghiệp nặng tại KCN Phú Mỹ 3 phải thi công ngay sau khi bơm cát san lấp. Tôi đề xuất bóc dỡ 2 m nền, lu lèn lại từng lớp 0,3 m và thí nghiệm từng lớp rồi mới làm tiếp.</p>
+  </div>
+  <div class="da">
+   <figure>
+    <svg viewBox="0 0 520 380" role="img" aria-label="Mặt cắt nền: nhà xưởng đặt trên phần nền đã bóc dỡ 2 m và lu lèn lại từng lớp 0,3 m, bên dưới là cát san lấp">
+     <rect width="520" height="380" fill="#fff"/>
+     <path d="M70 120V62L260 26 450 62V120Z" fill="#1C3F9B"/><path d="M260 26 450 62V120H260Z" fill="#16337F"/>
+     <path d="M70 62 260 26 450 62" fill="none" stroke="#00AEEF" stroke-width="6"/>
+     <rect x="100" y="80" width="70" height="40" fill="#fff"/><rect x="190" y="80" width="50" height="16" fill="#fff"/>
+     <rect y="134" width="520" height="246" fill="#C9CED8"/>
+     <rect x="50" y="120" width="420" height="14" fill="#3B3B3B"/>
+     <g id="lop"></g>
+     <path d="M488 134V316M480 134h16M480 316h16" stroke="#8B1921" stroke-width="3"/>
+     <text x="260" y="233" text-anchor="middle" font-size="21" font-weight="700" fill="#10192E">Lu lèn từng lớp 0,3 m</text>
+     <text x="474" y="300" text-anchor="end" font-size="20" font-weight="700" fill="#8B1921">2 m</text>
+     <text x="260" y="356" text-anchor="middle" font-size="20" fill="#3B3B3B">Cát san lấp</text>
+    </svg>
+    <figcaption>Sơ đồ minh họa, không theo tỷ lệ.</figcaption>
+   </figure>
+   <div class="chu">
+    <h3>Sau 2 năm, nền lún khoảng 15 cm</h3>
+    <div class="lun">
+     <div><p>Mi-Jack, số quan trắc <b>khoảng 15 cm</b></p><div class="thanh"><i style="width:50%;background:var(--cyan)"></i></div></div>
+     <div><p>Dự án tương tự trong khu vực, theo kinh nghiệm <b>25–30 cm</b></p><div class="thanh"><i style="width:83.3%;background:var(--than)"></i><i style="width:16.7%;background:#8D9098"></i></div></div>
+    </div>
+    <ul>
+     <li>Công trình sát biển: phun bi làm sạch kỹ kết cấu thép, dùng sơn chống ăn mòn muối biển và chọn vật liệu bao che hợp môi trường biển.</li>
+     <li>Dùng BIM và hình 3D để chốt phương án nhanh với chủ đầu tư.</li>
+     <li>Lúc cao điểm có 170 công nhân, không xảy ra sự cố công trình.</li>
+    </ul>
+   </div>
+  </div>
+  <dl class="so" style="margin-top:clamp(32px,4vw,56px)">
+   <div><dt>Vai trò</dt><dd>Quản lý dự án</dd></div>
+   <div><dt>Diện tích xây dựng</dt><dd>51.300 m²</dd></div>
+   <div><dt>Giá trị hợp đồng</dt><dd>hơn 218,5 tỷ đồng</dd></div>
+   <div><dt>28/02 đến 31/12/2024</dt><dd>308 ngày</dd></div>
+  </dl>
+  <div class="gcn">
+   <img src="anh/mi-jack-khanh-thanh-2025-02-28.webp" alt="Trao giấy chứng nhận trên sân khấu lễ khánh thành Mi-Jack Việt Nam ngày 28/02/2025">
+   <div><h3>Chủ đầu tư ghi nhận tiến độ và chất lượng</h3>
+   <p>Tại lễ khánh thành ngày 28/02/2025, Mi-Jack trao giấy chứng nhận cho Công ty SQC, ghi nhận tiến độ và chất lượng công trình.</p>
+   <p class="noi"><a href="https://sqccons.com/nha-may-mi-jack-viet-nam.html">Xem dự án trên trang SQC</a></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band"><div class="w khac">
+
+ <article class="da">
+  <div class="chu">
+   <h2>Farina: chỗ trong cùng làm trước</h2>
+   <p>Nhà máy thực phẩm tại KCN VSIP III có tiến độ gấp và mặt bằng giai đoạn 1 dùng tối đa hệ số sử dụng đất. Tôi lập tổng mặt bằng và trình tự thi công từ trong cùng ra phía đường KCN.</p>
+   <ul>
+    <li>Nhiều hệ thống kỹ thuật và phòng sạch theo tiêu chuẩn HACCP: sắp xếp nhân lực, tăng ca để giữ tiến độ.</li>
+    <li>Cuối năm vật liệu tăng giá, thiếu đá cấp phối và bê tông: chốt giá và nguồn vật tư sớm với nhà cung cấp.</li>
+   </ul>
+   <dl class="so">
+    <div><dt>Vai trò</dt><dd>Quản lý dự án</dd></div>
+    <div><dt>Diện tích xây dựng</dt><dd>14.000 m²</dd></div>
+    <div><dt>09/07/2025 đến 17/04/2026</dt><dd>283 ngày</dd></div>
+    <div><dt>Lúc cao điểm</dt><dd>150 công nhân</dd></div>
+   </dl>
+   <p class="noi"><a href="https://sqccons.com/nha-may-thuc-pham-farina.html">Xem dự án trên trang SQC</a></p>
+  </div>
+  <div class="hinh">
+   <figure>
+    <svg viewBox="0 0 520 300" role="img" aria-label="Sơ đồ mặt bằng: khu trong cùng làm trước, tiến dần ra phía đường khu công nghiệp">
+     <rect width="520" height="300" fill="#F2F4F7"/>
+     <rect x="432" width="88" height="300" fill="#3B3B3B"/><path d="M476 10V300" stroke="#fff" stroke-width="4" stroke-dasharray="22 16"/>
+     <rect x="20" y="24" width="122" height="190" fill="#1C3F9B"/><rect x="152" y="24" width="122" height="190" fill="#0083C4"/><rect x="284" y="24" width="122" height="190" fill="#8FD9F6"/>
+     <g font-size="20" font-weight="700" text-anchor="middle"><text x="81" y="126" fill="#fff">Trước</text><text x="345" y="126" fill="#10192E">Sau</text></g>
+     <path d="M30 252H388" stroke="#8B1921" stroke-width="5"/><path d="M384 238 408 252 384 266Z" fill="#8B1921"/>
+     <text x="30" y="288" font-size="19" fill="#3B3B3B">Từ trong cùng ra đường KCN</text>
+    </svg>
+    <figcaption>Sơ đồ minh họa trình tự, không phải bản vẽ mặt bằng.</figcaption>
+   </figure>
+   <figure style="margin-top:28px"><img src="anh/farina-khoi-cong-2025-07-09.webp" loading="lazy" alt="Đội SQC trên sân khấu lễ khởi công nhà máy thứ 2 của Farina"><figcaption>Lễ khởi công nhà máy thứ 2 của Farina, 09/07/2025.</figcaption></figure>
+  </div>
+ </article>
+
+ <article class="da">
+  <div class="hinh"><figure>
+   <svg viewBox="0 0 520 380" role="img" aria-label="Sơ đồ bốn zone thi công nối tiếp, mỗi zone bắt đầu sau zone trước 25 ngày">
+    <rect width="520" height="380" fill="#1C3F9B"/>
+    <g stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="5 6"><path d="M34 30V320M114 30V320M194 30V320M274 30V320"/></g>
+    <rect x="34" y="46" width="220" height="44" fill="#00AEEF"/><rect x="114" y="112" width="220" height="44" fill="#00AEEF"/><rect x="194" y="178" width="220" height="44" fill="#00AEEF"/><rect x="274" y="244" width="220" height="44" fill="#00AEEF"/>
+    <g font-size="20" font-weight="700" fill="#10192E"><text x="48" y="75">Zone trước</text><text x="288" y="273">Zone sau</text></g>
+    <g font-size="20" fill="#fff"><path d="M34 332H112M34 324v16M112 324v16" stroke="#fff" stroke-width="3"/><text x="34" y="364">25 ngày</text></g>
+   </svg><figcaption>Sơ đồ minh họa cách giãn zone, số zone không phải số thực tế.</figcaption></figure></div>
+  <div class="chu">
+   <h2>ACI Long Hậu: chia zone trên mặt bằng chật</h2>
+   <p>Nhà kho của Công ty Cổ phần Công nghiệp Lạnh Á Châu (ACI) phải tôn nền cao 1,5 m so với đường KCN trong điều kiện mưa gió. Đội dự án chia nhỏ zone, mỗi zone cách nhau 25 ngày, và tôn cao hai tuyến đường tạm để xe luôn có lối đi.</p>
+   <ul><li>Khu đất thấp, hay ngập: đào rãnh thu nước dọc hông nền đường để bơm trước khi thi công, kết hợp nền xi măng đất để gia cố.</li></ul>
+   <dl class="so">
+    <div><dt>Vai trò</dt><dd>Chỉ huy trưởng kiêm Quản lý dự án</dd></div>
+    <div><dt>Diện tích xây dựng</dt><dd>17.000 m²</dd></div>
+    <div><dt>Tính đến 12/2026</dt><dd>đạt 90% giá trị hợp đồng</dd></div>
+    <div><dt>Khởi công 09/04/2026</dt><dd>dự kiến xong 20/03/2027</dd></div>
+   </dl>
+   <p class="noi"><a href="https://sqccons.com/nha-kho-aci-long-hau.html">Xem dự án trên trang SQC</a></p>
+  </div>
+ </article>
+
+ <article class="da">
+  <div class="chu">
+   <h2>Thiên Long Long Thành: xây khi nhà máy vẫn sản xuất</h2>
+   <p>Nhà máy 5 tầng, mỗi tầng cao khoảng 7,5 m, sàn cáp dự ứng lực. Việc phát sinh bụi được chuyển sang ban đêm, ngoài lưới chắn bụi và vật rơi dùng hằng ngày.</p>
+   <ul><li>Để vật rơi khi tháo ván khuôn không làm bể mặt sàn, tôi cho rải đều 50 mm cát xây tô lên sàn trước khi chống sàn trên. Xong việc, cát được sàng lại để xây tô.</li></ul>
+   <dl class="so">
+    <div><dt>Vai trò</dt><dd>Quản lý dự án</dd></div>
+    <div><dt>5 tầng, 37,5 x 50 m</dt><dd>khoảng 9.375 m² sàn</dd></div>
+    <div><dt>Khánh thành</dt><dd>13/11/2022</dd></div>
+   </dl>
+  </div>
+  <div class="hinh">
+   <figure>
+    <svg viewBox="0 0 520 230" role="img" aria-label="Mặt cắt sàn: lớp cát xây tô dày 50 mm phủ trên mặt sàn để đỡ vật rơi">
+     <rect width="520" height="230" fill="#F2F4F7"/>
+     <rect width="520" height="26" fill="#3B3B3B"/>
+     <g fill="#8D9098"><rect x="60" y="26" width="10" height="104"/><rect x="190" y="26" width="10" height="104"/><rect x="320" y="26" width="10" height="104"/><rect x="450" y="26" width="10" height="104"/></g>
+     <rect y="130" width="520" height="42" fill="#8FD9F6"/><rect y="172" width="520" height="58" fill="#1C3F9B"/>
+     <text x="260" y="158" text-anchor="middle" font-size="20" font-weight="700" fill="#10192E">Cát xây tô 50 mm</text>
+     <text x="260" y="208" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Mặt sàn cần bảo vệ</text>
+    </svg><figcaption>Sơ đồ minh họa, không theo tỷ lệ.</figcaption>
+   </figure>
+   <figure style="margin-top:28px"><img src="anh/thien-long-khanh-thanh-2022-11-13.png" loading="lazy" alt="Đội dự án tại lễ khánh thành nhà máy mới Thiên Long Long Thành"><figcaption>Lễ khánh thành nhà máy mới, 13/11/2022.</figcaption></figure>
+  </div>
+ </article>
+</div></section>
+
+<section class="band lam" id="cach-lam"><div class="w">
+ <div class="dau"><h2>Cách tôi điều hành dự án</h2></div>
+ <div class="bon">
+  <div><h3>Làm thành hệ thống</h3><p>Việc lặp lại được đưa vào quy trình và công cụ, để dùng lâu dài thay vì xử lý từng lần.</p></div>
+  <div><h3>Lo cho đội ngũ</h3><p>Tôi quan tâm đến năng lực, trách nhiệm và quyền lợi của anh em trên công trường.</p></div>
+  <div><h3>Thực tế về chi phí và kết quả</h3><p>Mỗi tuần tôi theo sát tiến độ, thanh toán (IPC), phát sinh (VO), cung ứng vật tư, nhân công, thiết bị và hồ sơ chất lượng.</p></div>
+  <div><h3>Luôn học cái mới</h3><p>Tôi ứng dụng AI và tự động hóa vào công việc, đồng thời xây dựng hệ thống tri thức riêng.</p></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="w da">
+ <div class="chu">
+  <h2>Tự xây công cụ quản lý BOQ và gói thầu</h2>
+  <p>Hai công cụ này đang được dùng tại dự án ACI Long Hậu.</p>
+  <ul>
+   <li><b>Chia gói thầu:</b> nạp BOQ từ Excel, phân bổ công tác vào từng gói, đối soát phần chưa phân bổ và lưu nhật ký điều chuyển.</li>
+   <li><b>BOQ và ngân sách:</b> lọc theo bộ môn, gói thầu, công tác, rồi xuất lại ra Excel.</li>
+  </ul>
+ </div>
+ <div class="hinh"><div class="bang"><table>
+  <caption>BOQ theo gói thầu</caption>
+  <thead><tr><th>Công tác</th><th>Bộ môn</th><th>Đơn giá</th><th>Thành tiền</th></tr></thead>
+  <tbody id="boq"></tbody>
+ </table></div><p class="noi" style="margin-top:10px">Giao diện vẽ lại để minh họa. Đơn giá và thành tiền đã che.</p></div>
+</div></section>
+
+<section class="band nhat" id="ho-so"><div class="w">
+ <div class="toi">
+  <img src="anh/chan-dung.jpg" loading="lazy" alt="Chân dung Nguyễn Thế Viên">
+  <div>
+   <h2 style="margin-bottom:20px">Từ kỹ thuật hiện trường đến quản lý dự án</h2>
+   <ol class="qt">
+    <li><b>2014</b><span>Kỹ thuật hiện trường</span></li>
+    <li><b>2015</b><span>Kỹ sư QA/QC, shop drawing</span></li>
+    <li><b>2016–2017</b><span>Chỉ huy phó phụ trách thi công</span></li>
+    <li><b>2018–2020</b><span>Chỉ huy trưởng</span></li>
+    <li><b>2021–2023</b><span>Trưởng phòng đấu thầu kiêm Quản lý dự án</span></li>
+    <li><b>2024 đến nay</b><span>Quản lý dự án</span></li>
+   </ol>
+  </div>
+ </div>
+ <div class="hs">
+  <div><h3>Chứng chỉ hành nghề</h3><p>Giám sát công tác xây dựng công trình, hạng II.<br>Định giá xây dựng, hạng III.<br>Hiệu lực đến 13/11/2035.</p></div>
+  <div><h3>Học vấn</h3><p>Kỹ sư Kỹ thuật xây dựng, Trường Đại học Giao thông Vận tải, 2013.</p></div>
+  <div><h3>Phần mềm và ngoại ngữ</h3><p>Excel (viết code để tối ưu công việc), MS Project, CAD, Revit.<br>Tiếng Anh giao tiếp cơ bản.</p></div>
+ </div>
+</div></section>
+
+<section class="band lh" id="lien-he"><div class="w chu">
+ <h2>Trao đổi về dự án của bạn</h2>
+ <p>Nếu bạn chuẩn bị xây nhà máy hoặc nhà kho, hãy gửi tôi vị trí, quy mô và thời điểm cần đưa vào sử dụng. Dự án do SQC tiếp nhận và thực hiện. Đồng nghiệp và kỹ sư trẻ muốn trao đổi nghề cũng có thể nhắn cho tôi.</p>
+ <p class="to">Zalo <a href="https://zalo.me/0911089990">0911 089 990</a></p>
+ <p class="to">Email <a href="mailto:viennguyen@sqccons.com">viennguyen@sqccons.com</a></p>
+</div></section>
+</main>
+
+<footer><div class="w"><p>Trang giới thiệu cá nhân của Nguyễn Thế Viên. Trang chính thức của công ty: <a href="https://sqccons.com">sqccons.com</a>.</p></div></footer>
+
+<script>
+{
+ const lop=document.getElementById('lop'),h=26;
+ lop.innerHTML=Array.from({length:7},(_,i)=>`<rect x="50" y="${134+i*h}" width="420" height="${h-2}" fill="${i%2?'#8FD9F6':'#5CC8F2'}"/>`).join('');
+ const o='<span class="che" role="img" aria-label="đã che"></span>';
+ document.getElementById('boq').innerHTML=[['Thi công bê tông','Phần thô'],['Thi công cốt thép','Phần thô'],['Kết cấu thép','Cơ khí'],['Trần hoàn thiện','Hoàn thiện'],['Chữa cháy','MEP'],['Điều hòa, thông gió','MEP']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${o}</td><td>${o}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
